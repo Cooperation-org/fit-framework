@@ -17,5 +17,6 @@
     <modules>
         <module>model-openai</module>
         <module>tokenizer-hanlp</module>
+        <module>tool-youcom-search</module>
     </modules>
 </project>
